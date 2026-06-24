@@ -1,0 +1,21 @@
+node_modules/
+
+# Local environment and runtime state
+.env
+.env.*
+!.env.example
+.mastra/
+.pristine-agent/
+
+# Build and test outputs
+dist/
+build/
+coverage/
+test-results/
+*.log
+*.local
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
